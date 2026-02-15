@@ -1,0 +1,4 @@
+rootProject.name = "FoodOrderingMonorepo"
+include ':shared'
+include ':customer-app:app'
+include ':supplier-admin-app:app'
